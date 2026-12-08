@@ -153,3 +153,7 @@ dart run tool/docgen/bin/docgen.dart --check     # reports missing descriptions,
 dart run tool/docgen/bin/docgen.dart --dump-en   # Italian texts to translate, in the api.en.md format
 dart run tool/docgen/bin/docgen.dart             # rewrites doc/ and doc/en/
 ```
+
+## License
+
+[MIT](LICENSE).

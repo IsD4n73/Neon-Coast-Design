@@ -152,3 +152,7 @@ dart run tool/docgen/bin/docgen.dart --check     # segnala descrizioni, pagine e
 dart run tool/docgen/bin/docgen.dart --dump-en   # testi italiani da tradurre, nel formato di api.en.md
 dart run tool/docgen/bin/docgen.dart             # riscrive doc/ e doc/en/
 ```
+
+## Licenza
+
+[MIT](LICENSE).
